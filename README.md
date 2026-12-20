@@ -18,23 +18,6 @@ npm run build
 npm run preview
 ```
 
-## Before publishing
-
-Update these placeholders in `src/App.tsx`:
-- `YOUR_EMAIL@example.com`
-- LinkedIn URL
-- GitHub URL
-- Confirm the experience duration and all project outcomes are accurate and approved for public sharing.
-
-Consider adding a PDF resume at `public/resume.pdf`, then add a resume link to the hero or contact section.
-
-## Deploy to Vercel
-
-1. Create a GitHub repository and push this project.
-2. Import the repository at https://vercel.com/new.
-3. Select Vite (Vercel usually detects it automatically).
-4. Deploy. The default build command is `npm run build`, output directory is `dist`.
-
 ## Content note
 
 Project descriptions are generalized to avoid disclosing confidential company information. Review every metric and project detail before publishing.

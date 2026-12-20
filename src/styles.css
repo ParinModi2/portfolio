@@ -67,6 +67,7 @@ button { color: inherit; }
 h1, h2, h3, p { margin-top: 0; }
 h1, h2 { font-family: "Playfair Display", serif; font-weight: 500; letter-spacing: -.045em; }
 h1 { font-size: clamp(56px, 7.5vw, 94px); line-height: .99; margin-bottom: 28px; }
+.hero h2 { margin-bottom: 50px;}
 h1 em, h2 em { color: var(--accent); font-weight: 500; }
 .hero-copy { max-width: 520px; font-size: 16px; line-height: 1.8; color: var(--muted); }
 .hero-links { display: flex; align-items: center; gap: 28px; margin-top: 34px; }
@@ -123,7 +124,7 @@ h2 { font-size: clamp(38px, 5vw, 59px); line-height: 1.08; margin-bottom: 0; }
 .experience-company p, .experience-detail > p { color: var(--muted); font-size: 12px; line-height: 1.8; margin-bottom: 0; }
 .experience-note { border-top: 1px solid var(--line); margin-top: 25px; padding-top: 14px; }
 .contact-section { padding-top: 125px; padding-bottom: 130px; }
-.contact-section h2 { font-size: clamp(50px, 7vw, 82px); }
+/* .contact-section h2 { font-size: clamp(50px, 7vw, 82px); } */
 .contact-copy { max-width: 450px; color: var(--muted); font-size: 14px; line-height: 1.8; margin-top: 25px; }
 .contact-actions { display: flex; align-items: center; gap: 25px; margin-top: 30px; }
 .social-link { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600; transition: color .2s; }

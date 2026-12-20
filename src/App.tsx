@@ -134,7 +134,7 @@ function App() {
           <div className="hero-kicker"><span className="status-dot" /> SOFTWARE ENGINEER · SAN FRANCISCO BAY AREA</div>
           <div className="hero-grid">
             <div>
-              <motion.h1
+              <motion.h2
                 initial={{ opacity: 0, y: 18 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.65 }}
@@ -142,7 +142,7 @@ function App() {
                 I build digital<br />
                 experiences with<br />
                 <em>lasting impact.</em>
-              </motion.h1>
+              </motion.h2>
               <p className="hero-copy">
                 I'm Parin — a software engineer working across frontend and backend
                 systems. I turn complex workflows into thoughtful, reliable

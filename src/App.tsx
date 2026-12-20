@@ -110,6 +110,7 @@ function App() {
           <a href="#work" onClick={closeMenu}>Selected work</a>
           <a href="#about" onClick={closeMenu}>About</a>
           <a href="#approach" onClick={closeMenu}>Approach</a>
+          <a href="/portfolio/resume.pdf" onClick={closeMenu}>Resume</a>
           <a href="#contact" onClick={closeMenu}>Contact</a>
         </nav>
         <div className="header-actions">
